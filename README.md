@@ -33,6 +33,10 @@
   <a href="https://github.com/fragiola/skills/pulls" target="_blank">
     <img src="https://img.shields.io/github/issues-pr/fragiola/skills?" alt="Badge showing the total of project pull-requests"/>
   </a>
+
+  <a href="https://github.com/fragiola/skills/blob/main/LICENSE" target="_blank">
+    <img src="https://img.shields.io/github/license/fragiola/skills?color=f85149" alt="Badge showing project license type"/>
+  </a>
 </p>
 
 <p align="center">
